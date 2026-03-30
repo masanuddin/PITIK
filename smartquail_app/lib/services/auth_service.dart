@@ -1,26 +1,56 @@
+// Auth Service - Firebase Phone Auth + Anonymous Auth
+// ✅ Dipakai oleh: login_screen, otp_screen, splash_screen, settings_screen
+// lib/services/auth_service.dart
+
 import 'package:firebase_auth/firebase_auth.dart';
 
 class AuthService {
   static final FirebaseAuth _auth = FirebaseAuth.instance;
 
-  // Get current user
-  static User? get currentUser => _auth.currentUser;
+  // Simpan verificationId untuk OTP
+  static String _verificationId = '';
 
-  // Check if user is logged in
-  static bool get isLoggedIn => _auth.currentUser != null;
+  // ════════════════════════════════════════════
+  //  GETTERS
+  // ════════════════════════════════════════════
 
-  // Auth state stream
+  /// Stream auth state (untuk AuthWrapper di main.dart)
   static Stream<User?> get authStateChanges => _auth.authStateChanges();
 
-  // Store verification ID for OTP
-  static String? _verificationId;
-  static int? _resendToken;
+  /// User yang sedang login
+  static User? get currentUser => _auth.currentUser;
 
-  // ==================== PHONE AUTHENTICATION ====================
+  /// Apakah sudah login
+  static bool get isLoggedIn => _auth.currentUser != null;
 
-  /// Send OTP to phone number
-  /// [phoneNumber] format: +6281234567890
-  static Future<Map<String, dynamic>> sendOTP({
+  /// Apakah user tamu (anonymous)
+  static bool get isGuest => _auth.currentUser?.isAnonymous ?? true;
+
+  // ════════════════════════════════════════════
+  //  FORMAT NOMOR TELEPON
+  // ════════════════════════════════════════════
+
+  /// Format nomor ke +62xxx
+  static String formatPhoneNumber(String phone) {
+    phone = phone.trim().replaceAll(RegExp(r'[^\d]'), '');
+
+    // Hapus leading 0
+    if (phone.startsWith('0')) {
+      phone = phone.substring(1);
+    }
+    // Hapus leading 62
+    if (phone.startsWith('62')) {
+      phone = phone.substring(2);
+    }
+
+    return '+62$phone';
+  }
+
+  // ════════════════════════════════════════════
+  //  PHONE AUTH - KIRIM OTP
+  // ════════════════════════════════════════════
+
+  static Future<void> sendOTP({
     required String phoneNumber,
     required Function(String verificationId) onCodeSent,
     required Function(String error) onError,
@@ -29,72 +59,94 @@ class AuthService {
       await _auth.verifyPhoneNumber(
         phoneNumber: phoneNumber,
         timeout: const Duration(seconds: 60),
-        
-        // Called when verification is done automatically (auto-retrieve SMS)
+
+        // Auto-verify (Android saja)
         verificationCompleted: (PhoneAuthCredential credential) async {
-          // Auto sign-in (Android only)
-          await _auth.signInWithCredential(credential);
+          try {
+            await _auth.signInWithCredential(credential);
+          } catch (e) {
+            onError('Auto-verification gagal: ${e.toString()}');
+          }
         },
-        
-        // Called when verification fails
+
+        // Verifikasi gagal
         verificationFailed: (FirebaseAuthException e) {
-          String errorMessage = _getErrorMessage(e.code);
-          onError(errorMessage);
+          String message;
+          switch (e.code) {
+            case 'invalid-phone-number':
+              message = 'Nomor telepon tidak valid';
+              break;
+            case 'too-many-requests':
+              message = 'Terlalu banyak percobaan. Coba lagi nanti.';
+              break;
+            case 'quota-exceeded':
+              message = 'Kuota SMS habis. Coba lagi besok.';
+              break;
+            default:
+              message = 'Error: ${e.message ?? e.code}';
+          }
+          onError(message);
         },
-        
-        // Called when code is sent to phone
+
+        // Kode OTP terkirim
         codeSent: (String verificationId, int? resendToken) {
           _verificationId = verificationId;
-          _resendToken = resendToken;
           onCodeSent(verificationId);
         },
-        
-        // Called when auto-retrieval timeout
+
+        // Timeout auto-verify
         codeAutoRetrievalTimeout: (String verificationId) {
           _verificationId = verificationId;
         },
-        
-        forceResendingToken: _resendToken,
       );
-      
-      return {'success': true};
     } catch (e) {
-      return {'success': false, 'error': e.toString()};
+      onError('Gagal mengirim OTP: ${e.toString()}');
     }
   }
 
-  /// Verify OTP code
+  // ════════════════════════════════════════════
+  //  PHONE AUTH - VERIFIKASI OTP
+  // ════════════════════════════════════════════
+
   static Future<Map<String, dynamic>> verifyOTP({
     required String otp,
     String? verificationId,
   }) async {
     try {
-      final vid = verificationId ?? _verificationId;
-      
-      if (vid == null) {
-        return {'success': false, 'error': 'Verification ID not found. Please request OTP again.'};
-      }
-
-      PhoneAuthCredential credential = PhoneAuthProvider.credential(
-        verificationId: vid,
+      final credential = PhoneAuthProvider.credential(
+        verificationId: verificationId ?? _verificationId,
         smsCode: otp,
       );
 
-      UserCredential userCredential = await _auth.signInWithCredential(credential);
-      
+      final userCredential = await _auth.signInWithCredential(credential);
+
       return {
         'success': true,
         'user': userCredential.user,
         'isNewUser': userCredential.additionalUserInfo?.isNewUser ?? false,
       };
     } on FirebaseAuthException catch (e) {
-      return {'success': false, 'error': _getErrorMessage(e.code)};
+      String message;
+      switch (e.code) {
+        case 'invalid-verification-code':
+          message = 'Kode OTP salah. Coba lagi.';
+          break;
+        case 'session-expired':
+          message = 'Sesi expired. Kirim ulang kode OTP.';
+          break;
+        default:
+          message = 'Verifikasi gagal: ${e.message ?? e.code}';
+      }
+      return {'success': false, 'error': message};
     } catch (e) {
-      return {'success': false, 'error': e.toString()};
+      return {'success': false, 'error': 'Error: ${e.toString()}'};
     }
   }
 
-  /// Resend OTP
+  // ════════════════════════════════════════════
+  //  PHONE AUTH - KIRIM ULANG OTP
+  // ════════════════════════════════════════════
+
   static Future<void> resendOTP({
     required String phoneNumber,
     required Function(String verificationId) onCodeSent,
@@ -107,64 +159,39 @@ class AuthService {
     );
   }
 
-  // ==================== SIGN OUT ====================
+  // ════════════════════════════════════════════
+  //  ANONYMOUS AUTH (Tamu)
+  // ════════════════════════════════════════════
 
-  /// Sign out current user
-  static Future<void> signOut() async {
-    await _auth.signOut();
-  }
-
-  // ==================== ANONYMOUS AUTH ====================
-
-  /// Sign in anonymously (for testing/guest mode)
   static Future<Map<String, dynamic>> signInAnonymously() async {
     try {
-      UserCredential userCredential = await _auth.signInAnonymously();
-      return {'success': true, 'user': userCredential.user};
+      final userCredential = await _auth.signInAnonymously();
+      return {
+        'success': true,
+        'user': userCredential.user,
+      };
     } on FirebaseAuthException catch (e) {
-      return {'success': false, 'error': _getErrorMessage(e.code)};
+      return {
+        'success': false,
+        'error': 'Login tamu gagal: ${e.message ?? e.code}',
+      };
     } catch (e) {
-      return {'success': false, 'error': e.toString()};
+      return {
+        'success': false,
+        'error': 'Error: ${e.toString()}',
+      };
     }
   }
 
-  // ==================== HELPER METHODS ====================
+  // ════════════════════════════════════════════
+  //  SIGN OUT
+  // ════════════════════════════════════════════
 
-  /// Format phone number to E.164 format
-  static String formatPhoneNumber(String phone) {
-    // Remove all non-digit characters
-    String digits = phone.replaceAll(RegExp(r'[^\d]'), '');
-    
-    // If starts with 0, replace with +62 (Indonesia)
-    if (digits.startsWith('0')) {
-      digits = '62${digits.substring(1)}';
-    }
-    
-    // If doesn't start with country code, add +62
-    if (!digits.startsWith('62')) {
-      digits = '62$digits';
-    }
-    
-    return '+$digits';
-  }
-
-  /// Get user-friendly error message
-  static String _getErrorMessage(String code) {
-    switch (code) {
-      case 'invalid-phone-number':
-        return 'Nomor telepon tidak valid';
-      case 'too-many-requests':
-        return 'Terlalu banyak percobaan. Coba lagi nanti';
-      case 'invalid-verification-code':
-        return 'Kode OTP salah';
-      case 'session-expired':
-        return 'Sesi expired. Silakan minta OTP baru';
-      case 'quota-exceeded':
-        return 'Kuota SMS habis. Hubungi admin';
-      case 'network-request-failed':
-        return 'Tidak ada koneksi internet';
-      default:
-        return 'Terjadi kesalahan: $code';
+  static Future<void> signOut() async {
+    try {
+      await _auth.signOut();
+    } catch (e) {
+      print('[AuthService] Sign out error: $e');
     }
   }
 }

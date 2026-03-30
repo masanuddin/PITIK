@@ -1,3 +1,7 @@
+// OTP Screen - Verifikasi kode OTP
+// ✅ Navigasi: setelah verify → pop ke '/' → AuthWrapper handle redirect
+// lib/screens/otp_screen.dart
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'dart:async';
@@ -78,14 +82,13 @@ class _OTPScreenState extends State<OTPScreen> {
     setState(() => _isLoading = false);
 
     if (result['success']) {
-      // ✅ FIX: Navigate back to root and let AuthWrapper handle redirect
       _showSuccess('Login berhasil!');
       
-      // Pop semua screen sampai root (AuthWrapper akan auto redirect ke Dashboard)
-      Navigator.of(context).pushNamedAndRemoveUntil('/', (route) => false);
+      // ✅ Pop semua screen sampai root
+      // AuthWrapper akan otomatis detect auth state dan tampilkan Dashboard
+      Navigator.of(context).popUntil((route) => route.isFirst);
     } else {
       _showError(result['error']);
-      // Clear OTP fields on error
       for (var controller in _controllers) {
         controller.clear();
       }
@@ -136,14 +139,11 @@ class _OTPScreenState extends State<OTPScreen> {
 
   void _onOTPDigitChanged(String value, int index) {
     if (value.length == 1 && index < 5) {
-      // Move to next field
       _focusNodes[index + 1].requestFocus();
     } else if (value.isEmpty && index > 0) {
-      // Move to previous field on delete
       _focusNodes[index - 1].requestFocus();
     }
 
-    // Auto-verify when all 6 digits entered
     if (_otp.length == 6) {
       _verifyOTP();
     }
@@ -169,7 +169,6 @@ class _OTPScreenState extends State<OTPScreen> {
             children: [
               const SizedBox(height: 20),
               
-              // Title
               const Text(
                 'Verifikasi',
                 style: TextStyle(
@@ -181,7 +180,6 @@ class _OTPScreenState extends State<OTPScreen> {
               ),
               const SizedBox(height: 12),
               
-              // Subtitle
               Text.rich(
                 TextSpan(
                   text: 'Masukkan 6 digit kode yang dikirim ke\n',
@@ -313,11 +311,9 @@ class _OTPScreenState extends State<OTPScreen> {
               
               const SizedBox(height: 24),
               
-              // Help text
               Center(
                 child: TextButton(
                   onPressed: () {
-                    // Show help dialog
                     showDialog(
                       context: context,
                       builder: (context) => AlertDialog(
