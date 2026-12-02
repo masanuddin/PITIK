@@ -1,0 +1,2362 @@
+{
+ "-Ox57DrP0ruCuCR5Gxvp": {
+  "boot_epoch": 1783587990,
+  "reset_reason": "POWER_ON"
+ },
+ "-Ox5BDu_u40NDwX8S_9i": {
+  "boot_epoch": 1783589039,
+  "reset_reason": "POWER_ON"
+ },
+ "-Ox5FEvWRUuX3KEsSOYY": {
+  "boot_epoch": 1783590092,
+  "reset_reason": "POWER_ON"
+ },
+ "-Ox8sTNDVhE4GiUGhDrQ": {
+  "boot_epoch": 1783650969,
+  "reset_reason": "POWER_ON"
+ },
+ "-Ox8szZV5k0JhqcenXP3": {
+  "boot_epoch": 1783651105,
+  "reset_reason": "POWER_ON"
+ },
+ "-Ox8v8_Ps5w_5VLBm1Ci": {
+  "boot_epoch": 1783651659,
+  "reset_reason": "TASK_WDT"
+ },
+ "-Ox8vri2ERVKclAB7FEv": {
+  "boot_epoch": 1783651859,
+  "reset_reason": "TASK_WDT"
+ },
+ "-Ox8y1JKOwkvUtgB-Sbj": {
+  "boot_epoch": 1783652426,
+  "reset_reason": "POWER_ON"
+ },
+ "-Ox90Vv9Johlc4cnt1Rc": {
+  "boot_epoch": 1783653338,
+  "reset_reason": "POWER_ON"
+ },
+ "-Ox97kcs0rBWjLMeSaKJ": {
+  "boot_epoch": 1783655238,
+  "reset_reason": "TASK_WDT"
+ },
+ "-Ox9BJPf71GwE5QM8aIi": {
+  "boot_epoch": 1783656170,
+  "reset_reason": "TASK_WDT"
+ },
+ "-Ox9um94nfTwWvWw1v4w": {
+  "boot_epoch": 1783668351,
+  "reset_reason": "POWER_ON"
+ },
+ "-OxA4j6E_COYRzWRp5uM": {
+  "boot_epoch": 1783671102,
+  "reset_reason": "TASK_WDT"
+ },
+ "-OxA5P8hJmN4ICg0q0pA": {
+  "boot_epoch": 1783671398,
+  "reset_reason": "POWER_ON"
+ },
+ "-OxA7nVIb_ny2c9H_8E9": {
+  "boot_epoch": 1783672027,
+  "reset_reason": "TASK_WDT"
+ },
+ "-OxALtT9lo4xpIrxzDTb": {
+  "boot_epoch": 1783675721,
+  "reset_reason": "POWER_ON"
+ },
+ "-OxAS-FaOQtt3-_g74yA": {
+  "boot_epoch": 1783677322,
+  "reset_reason": "POWER_ON"
+ },
+ "-OxASL6-yG584uH_jkXk": {
+  "boot_epoch": 1783677411,
+  "reset_reason": "POWER_ON"
+ },
+ "-OxAVV6OaLCl37hjLX3B": {
+  "boot_epoch": 1783678238,
+  "reset_reason": "TASK_WDT"
+ },
+ "-OxAXujAi9-GZ7xKtYAK": {
+  "boot_epoch": 1783678872,
+  "reset_reason": "TASK_WDT"
+ },
+ "-OxAYD3ZEG_1lrHxkaYv": {
+  "boot_epoch": 1783678951,
+  "reset_reason": "TASK_WDT"
+ },
+ "-OxAYv8OJqR-xXmwrD8Z": {
+  "boot_epoch": 1783679136,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6civrIcs6zLHICStnZ": {
+  "boot_epoch": 1794905980,
+  "reset_reason": "POWER_ON"
+ },
+ "-P6cjM5E5t0uihICqwXL": {
+  "boot_epoch": 1794906091,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6cjoKZF_mw1aQtrH1d": {
+  "boot_epoch": 1794906211,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6cllVFef1d6qs4lwsY": {
+  "boot_epoch": 1794906718,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6cltq1WQ2LJpoagWFo": {
+  "boot_epoch": 1794906758,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6cm3dBcVe4JDOKl0qG": {
+  "boot_epoch": 1794906802,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6cpBjQxl17zSSLI6zv": {
+  "boot_epoch": 1794907622,
+  "reset_reason": "POWER_ON"
+ },
+ "-P6hbhaWD2EffANW8VgL": {
+  "boot_epoch": 1794987972,
+  "reset_reason": "POWER_ON"
+ },
+ "-P6hdWHOn5xB4Gy_gwTo": {
+  "boot_epoch": 1794988446,
+  "reset_reason": "POWER_ON"
+ },
+ "-P6hfJMOg-QaoO4ipdPe": {
+  "boot_epoch": 1794988918,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6hg3Z6wKgQViMB-lzS": {
+  "boot_epoch": 1794989115,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6megX2pLW9nyjqTbiz": {
+  "boot_epoch": 1795072641,
+  "reset_reason": "POWER_ON"
+ },
+ "-P6mgH3m2NHpzrVKgglP": {
+  "boot_epoch": 1795073056,
+  "reset_reason": "POWER_ON"
+ },
+ "-P6mgWvsIoSYYnRIoVqp": {
+  "boot_epoch": 1795073121,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6mh-VKdQ5JgkVrJNwY": {
+  "boot_epoch": 1795073246,
+  "reset_reason": "TASK_WDT"
+ },
+ "-P6miG9ylEbr4Fi-HTju": {
+  "boot_epoch": 1795073577,
+  "fw": "v1.2-log",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 10
+ },
+ "-P6mjQ8z3yOMbosgq0Oi": {
+  "boot_epoch": 1795073880,
+  "fw": "v1.2-log",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6mjtZCsGn0ggh8WGyJ": {
+  "boot_epoch": 1795074005,
+  "fw": "v1.2-log",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6mk8LdfuYWxEPA8tsY": {
+  "boot_epoch": 1795074069,
+  "fw": "v1.2-log",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P6mkpfGkkNWeRycF2BH": {
+  "boot_epoch": 1795074251,
+  "fw": "v1.2-log",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 10
+ },
+ "-P6mlpO7hr_NXRK7ub_1": {
+  "boot_epoch": 1795074512,
+  "fw": "v1.2-log",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6moE-yLXuVt0SEmuSD": {
+  "boot_epoch": 1795075141,
+  "fw": "v1.2-log",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P6mpadySYBvm0IhVWPb": {
+  "boot_epoch": 1795075500,
+  "fw": "v1.2-log",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6mqm-aXf-AWc2oyWR5": {
+  "boot_epoch": 1795075808,
+  "fw": "v1.2-log",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 9
+ },
+ "-P6mrTn_3aDwSOEdMUxV": {
+  "boot_epoch": 1795075992,
+  "fw": "v1.2-log",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n4RqY61pmy55wTI02": {
+  "boot_epoch": 1795079654,
+  "fw": "v1.3-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 11
+ },
+ "-P6n4VToDGREOYCHhCik": {
+  "boot_epoch": 1795079669,
+  "fw": "v1.3-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P6n4Z82-wzFQXr-3lk_": {
+  "boot_epoch": 1795079684,
+  "fw": "v1.3-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P6n4bUIaA2fyCJbN-ln": {
+  "boot_epoch": 1795079698,
+  "fw": "v1.3-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n4gDqH6KRzHNcJgK2": {
+  "boot_epoch": 1795079717,
+  "fw": "v1.3-nx",
+  "last_stage": 8,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n4jqoc82NLTIVvhaJ": {
+  "boot_epoch": 1795079732,
+  "fw": "v1.3-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n4nZFbn5GUEZ_Q8-z": {
+  "boot_epoch": 1795079747,
+  "fw": "v1.3-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n4qy001tc4VUILtc9": {
+  "boot_epoch": 1795079761,
+  "fw": "v1.3-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n4y6NYXvEXS3b3z_l": {
+  "boot_epoch": 1795079790,
+  "fw": "v1.3-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 13
+ },
+ "-P6n50yaFL6-H3exDY7U": {
+  "boot_epoch": 1795079806,
+  "fw": "v1.3-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n54MlDdZ_RyaZUffQ": {
+  "boot_epoch": 1795079820,
+  "fw": "v1.3-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n580xAoILCc9Zvr7W": {
+  "boot_epoch": 1795079835,
+  "fw": "v1.3-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n6jNdpfnZNW82UByk": {
+  "boot_epoch": 1795080254,
+  "fw": "v1.3-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 13
+ },
+ "-P6n6mduXaRqdYNuSO5M": {
+  "boot_epoch": 1795080268,
+  "fw": "v1.3-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n70Oo1bWyf04HbhHl": {
+  "boot_epoch": 1795080328,
+  "fw": "v1.5-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 27
+ },
+ "-P6n744-9_UR_79aXwqz": {
+  "boot_epoch": 1795080342,
+  "fw": "v1.5-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n9jJsjcXz25x_2op7": {
+  "boot_epoch": 1795081041,
+  "fw": "v1.5-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 10
+ },
+ "-P6n9mmZbYgKdg3Q4vNu": {
+  "boot_epoch": 1795081055,
+  "fw": "v1.5-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n9qbba4QvEn_vSjDC": {
+  "boot_epoch": 1795081070,
+  "fw": "v1.5-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n9u8f7XePGFAyOauy": {
+  "boot_epoch": 1795081085,
+  "fw": "v1.5-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6n9xwQ2_NHacKKOk7C": {
+  "boot_epoch": 1795081100,
+  "fw": "v1.5-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6nA13L_Z7-a5Lmwf45": {
+  "boot_epoch": 1795081117,
+  "fw": "v1.5-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6nA50knUIgqHMxlmLr": {
+  "boot_epoch": 1795081133,
+  "fw": "v1.5-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P6nAAPQd_9hcD7HboY6": {
+  "boot_epoch": 1795081155,
+  "fw": "v1.5-nx",
+  "last_stage": 0,
+  "reset_reason": "PANIC",
+  "uptime_s": 7
+ },
+ "-P6nAE9Nj8IYcHRlIHSI": {
+  "boot_epoch": 1795081171,
+  "fw": "v1.5-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6nAJ0Maqs6RA1bQAQF": {
+  "boot_epoch": 1795081191,
+  "fw": "v1.5-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6nAMYvM9sydNXdFPGj": {
+  "boot_epoch": 1795081205,
+  "fw": "v1.5-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6nAQIOKhVkefOWmHE-": {
+  "boot_epoch": 1795081221,
+  "fw": "v1.5-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6nAVXGYieM4oIwAK1U": {
+  "boot_epoch": 1795081242,
+  "fw": "v1.5-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P6nAZPZz43HFOP5Z8Kh": {
+  "boot_epoch": 1795081258,
+  "fw": "v1.5-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P6nAcEHon4u9JlGy1tu": {
+  "boot_epoch": 1795081273,
+  "fw": "v1.5-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6nAfqJAzx5ibqm9HeD": {
+  "boot_epoch": 1795081288,
+  "fw": "v1.5-nx",
+  "last_stage": 5,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6nBTjermaldV1jDwai": {
+  "boot_epoch": 1795081497,
+  "fw": "v1.5-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 27
+ },
+ "-P6nBnO4D2WP-B80Hm7M": {
+  "boot_epoch": 1795081581,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 23
+ },
+ "-P6nBuSNH-JwIvfhpSJg": {
+  "boot_epoch": 1795081610,
+  "fw": "v1.6-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6nC3nYvghA_ZcvR7ug": {
+  "boot_epoch": 1795081653,
+  "fw": "v1.6-nx",
+  "last_stage": 7,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P6r0O8CQUAmeMSM209D": {
+  "boot_epoch": 1795145699,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 10
+ },
+ "-P6r35bjB0tbtH7rg6Sa": {
+  "boot_epoch": 1795146405,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "PANIC",
+  "uptime_s": 6
+ },
+ "-P6rAT4JOdsuOnryu05A": {
+  "boot_epoch": 1795148341,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 12
+ },
+ "-P6rCEjKQY1Zvut7kaHw": {
+  "boot_epoch": 1795148806,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 8
+ },
+ "-P75SZnbPAcbsKkHSOMw": {
+  "boot_epoch": 1795404745,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 11
+ },
+ "-P75U34smTq-PdZQvxK5": {
+  "boot_epoch": 1795405136,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 8
+ },
+ "-P75UsSLqbWAvEKcLHlN": {
+  "boot_epoch": 1795405350,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 8
+ },
+ "-P75WO9foPi9Y0QTpBDE": {
+  "boot_epoch": 1795405746,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 12
+ },
+ "-P75WXqwC5uBkJxx7b2C": {
+  "boot_epoch": 1795405786,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 13
+ },
+ "-P767LOx4To58qPJgXEj": {
+  "boot_epoch": 1795415958,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 11
+ },
+ "-P76EVyZ2aczbqtqo7nK": {
+  "boot_epoch": 1795417837,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 10
+ },
+ "-P76esgHxbQy51mZROAX": {
+  "boot_epoch": 1795425012,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 7
+ },
+ "-P7AU_nUtG3-3u1OM6Z9": {
+  "boot_epoch": 20,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 20
+ },
+ "-P7AaMayfgiqUOQ1ti3F": {
+  "boot_epoch": 1795490937,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 9
+ },
+ "-P7Abx4a-Zu2BLkGiLHi": {
+  "boot_epoch": 1795491352,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 10
+ },
+ "-P7Ac-N6AXDKN8uzaTN8": {
+  "boot_epoch": 1795491366,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7Ac272Qj1GN3abzbPs": {
+  "boot_epoch": 1795491377,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Ac4etvdVH569_JBMJ": {
+  "boot_epoch": 1795491388,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7Ac8rsH20c2kmJXfL_": {
+  "boot_epoch": 1795491405,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AcBKM7phkolU3xL6L": {
+  "boot_epoch": 1795491415,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AcDpnjiRlJN0IKfDI": {
+  "boot_epoch": 1795491425,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AcGr8Ac-44Sx3fblt": {
+  "boot_epoch": 1795491437,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7AcLsTJgkCA2kgVg_J": {
+  "boot_epoch": 1795491458,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AcSQxLIEmgIWIqcYr": {
+  "boot_epoch": 1795491485,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Ad9IY93Z9J-B343ua": {
+  "boot_epoch": 1795491668,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AdCOb47UbmAU2w2T_": {
+  "boot_epoch": 1795491681,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AdF094WUhR9wLyfWS": {
+  "boot_epoch": 1795491692,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AdIgZgfUtmzCGoNe4": {
+  "boot_epoch": 1795491707,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AdMelyoXim0-zyMmY": {
+  "boot_epoch": 1795491723,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AdPKiQQgfURA7h_lB": {
+  "boot_epoch": 1795491734,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AdSLZc3LPyfqcbHrA": {
+  "boot_epoch": 1795491747,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AdVsxMB01h7d_DJiq": {
+  "boot_epoch": 1795491761,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AdYLqcP3QryK9eJw5": {
+  "boot_epoch": 1795491771,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AdaLbnwrVYlwuhZ8O": {
+  "boot_epoch": 1795491784,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7Adf2loGKWdGzg_yDQ": {
+  "boot_epoch": 1795491803,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7Adi3O7DlEqNDKLFr4": {
+  "boot_epoch": 1795491815,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7Adl6a0mnU3owQQ1JA": {
+  "boot_epoch": 1795491828,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AdojsAo-C41Op72JY": {
+  "boot_epoch": 1795491842,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Ads9xudk5TLD8E4me": {
+  "boot_epoch": 1795491856,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7Adv5p3cvnQJYD6qmG": {
+  "boot_epoch": 1795491869,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7AdxfVADQM-BiTZ_d4": {
+  "boot_epoch": 1795491879,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7Ae20cXAdLrsHEL4fJ": {
+  "boot_epoch": 1795491901,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Ae6uQBSuQp5XbVS5q": {
+  "boot_epoch": 1795491920,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 14
+ },
+ "-P7AeAzCcw9KlieIQTI_": {
+  "boot_epoch": 1795491937,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AeG72GffgWM6deRA5": {
+  "boot_epoch": 1795491959,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AeKak0RaUD4aJXxJw": {
+  "boot_epoch": 1795491977,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7AeO7-tXqxbAOOpPHm": {
+  "boot_epoch": 1795491991,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AeRFCaJSZ27aCfRpj": {
+  "boot_epoch": 1795492004,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AeTvj7Ala_zmwx1VP": {
+  "boot_epoch": 1795492015,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AeWj08qazVG6QDfia": {
+  "boot_epoch": 1795492027,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AeZuw3DfPIEg18xTG": {
+  "boot_epoch": 1795492040,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AecjQO0SGP6iC4Y7m": {
+  "boot_epoch": 1795492055,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AefsPN7ZRAd5ZduwO": {
+  "boot_epoch": 1795492068,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7Aeiy-TZqBAt47FrIK": {
+  "boot_epoch": 1795492081,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AelRR_Oa2RatM4ble": {
+  "boot_epoch": 1795492091,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AeoMsTALlDDliNiuA": {
+  "boot_epoch": 1795492103,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7AexWgmx_H1enxUUDQ": {
+  "boot_epoch": 1795492140,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7Af-LMsb4RFGKvdpKE": {
+  "boot_epoch": 1795492152,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Af3Cja_1WV-biGqoL": {
+  "boot_epoch": 1795492168,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Af63K6v3tRJ8s-gca": {
+  "boot_epoch": 1795492180,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AfAVHU-fi5-iZLePz": {
+  "boot_epoch": 1795492198,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AfEa62xOB7fkXao1j": {
+  "boot_epoch": 1795492215,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AfHwbn1vv3_OZXKti": {
+  "boot_epoch": 1795492228,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7AfKeWtluUEpg0euLp": {
+  "boot_epoch": 1795492239,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AfOfox6xsH8jmPOYN": {
+  "boot_epoch": 1795492256,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 11
+ },
+ "-P7AfV6px_OKJ35zqKEx": {
+  "boot_epoch": 1795492282,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AfYdDGPX0CIpGnUz0": {
+  "boot_epoch": 1795492297,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AfcEBC7viHJ47QpWz": {
+  "boot_epoch": 1795492315,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Afj6XF5dYb6JhUgQ9": {
+  "boot_epoch": 1795492343,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7AfmDkDNHUn-78RGBa": {
+  "boot_epoch": 1795492356,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Afok3FvH6nt1pFZGE": {
+  "boot_epoch": 1795492366,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AfrQhiEu5jTMzJeg6": {
+  "boot_epoch": 1795492377,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Afv05QKuXvRzH3HQM": {
+  "boot_epoch": 1795492392,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7AfxguBnPF1Wuqy27R": {
+  "boot_epoch": 1795492403,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Ag0n2jZpfhGRD0l4L": {
+  "boot_epoch": 1795492420,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Ag4Of9a9G3vFpaSII": {
+  "boot_epoch": 1795492435,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7Ag8UyfyKvVLqetAAU": {
+  "boot_epoch": 1795492452,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7AgPiYv__LuYEAy63U": {
+  "boot_epoch": 1795492522,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7BDkjb5RB8ZWVkBdxz": {
+  "boot_epoch": 1795501525,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 41
+ },
+ "-P7BFFwE1eUmLc1YYtsm": {
+  "boot_epoch": 1795501919,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 9
+ },
+ "-P7BFRHZPc03YicPIcBj": {
+  "boot_epoch": 1795501966,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BG1WL37BgUKTM-i_o": {
+  "boot_epoch": 1795502123,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BG4a8qAbMMOBAT_1b": {
+  "boot_epoch": 1795502135,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BG9csgoX4jdJsfdoj": {
+  "boot_epoch": 1795502156,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "PANIC",
+  "uptime_s": 6
+ },
+ "-P7BGFXYT4OWavfhTnMo": {
+  "boot_epoch": 1795502180,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "PANIC",
+  "uptime_s": 6
+ },
+ "-P7BGMP5viogItk9cNxB": {
+  "boot_epoch": 1795502208,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BGkzFl-jUI7A1kcMC": {
+  "boot_epoch": 1795502313,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BGrtv4-LglbPfIT5q": {
+  "boot_epoch": 1795502341,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BGuPMZHLO0UwXMqDu": {
+  "boot_epoch": 1795502351,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BH49uoh-ak2q0qaaC": {
+  "boot_epoch": 1795502396,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BHJSQLVHu0vyIT82U": {
+  "boot_epoch": 1795502458,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BIkW3hEkcK7bgX5JK": {
+  "boot_epoch": 1795502835,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 9
+ },
+ "-P7BIogOjxZPZJhaNqLz": {
+  "boot_epoch": 1795502852,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BJ7DALAXQez2R_rgH": {
+  "boot_epoch": 1795502932,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BJVAp7BjzfgiSfiQ_": {
+  "boot_epoch": 1795503030,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BJXkYlXgMV9tDHWf8": {
+  "boot_epoch": 1795503041,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BJaCgT6KrmJ-mSbb5": {
+  "boot_epoch": 1795503055,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BLsMYyVoFDc0tQ7ou": {
+  "boot_epoch": 1795503655,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BM2mcGsklfgmZKM_y": {
+  "boot_epoch": 1795503700,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BMWUNdz6sveqvOImx": {
+  "boot_epoch": 1795503822,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BMZ57Om1f0SnlW4D8": {
+  "boot_epoch": 1795503833,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7BOSwZqt2hxEqmUd9r": {
+  "boot_epoch": 1795504332,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 10
+ },
+ "-P7BP2UwGPdJgBfWhg0X": {
+  "boot_epoch": 1795504486,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 23
+ },
+ "-P7BPUUYkAlf3NKIZgqP": {
+  "boot_epoch": 1795504600,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 10
+ },
+ "-P7BPd1KkS8C8dkyO1hz": {
+  "boot_epoch": 1795504640,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 9
+ },
+ "-P7BR2M0oXuAPuY_61mS": {
+  "boot_epoch": 1795505010,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 13
+ },
+ "-P7BSOX8BNRBItQNArRe": {
+  "boot_epoch": 1795505363,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7BVVZorVlfu2oYNvGx": {
+  "boot_epoch": 1795506177,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P7BXbdLD4fyQw39Xmhx": {
+  "boot_epoch": 1795506731,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 12
+ },
+ "-P7BaChTR_oBsKnFYKLq": {
+  "boot_epoch": 1795507673,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7BaZcQ1O5z-6lRPgF4": {
+  "boot_epoch": 1795507767,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BanjLBhBVLEgFyrPb": {
+  "boot_epoch": 1795507829,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BaymcAvU8p4rfa6Hn": {
+  "boot_epoch": 1795507874,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 9
+ },
+ "-P7BbEYO8WYKO28ruXVj": {
+  "boot_epoch": 1795507943,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7BbHRfz1jX_yRXM1xA": {
+  "boot_epoch": 1795507955,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7Bkaiat7EM8thyC2Eq": {
+  "boot_epoch": 1795510397,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 8
+ },
+ "-P7Br_lY9fTQvlImwyy7": {
+  "boot_epoch": 1795512228,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 10
+ },
+ "-P7Gxyt7NwjBv_O2KdkP": {
+  "boot_epoch": 1795597790,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 8
+ },
+ "-P7Ml3D271lPKXbA9BR0": {
+  "boot_epoch": 1795695068,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 11
+ },
+ "-P7MndH-qShJ6ihtYCLF": {
+  "boot_epoch": 1795695729,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7MsJlTNd7Ejpx6o9I4": {
+  "boot_epoch": 1795696970,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 16
+ },
+ "-P7MutkdsQW0pXaxvxek": {
+  "boot_epoch": 1795697645,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P7MwHZGFi_CAwlv0g-k": {
+  "boot_epoch": 1795698010,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7Mz442LxeLPKjN5cpn": {
+  "boot_epoch": 1795698741,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P7N4gAddYbO1qVk4h9o": {
+  "boot_epoch": 1795700474,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 17
+ },
+ "-P7N4rV6eJCGJ4cD5_QD": {
+  "boot_epoch": 1795700520,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N4u2qaauzt98dhoqq": {
+  "boot_epoch": 1795700531,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N4xcZP_HxeqsHpfOG": {
+  "boot_epoch": 1795700546,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N527be9Hxt9rjAdAF": {
+  "boot_epoch": 1795700568,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N54ggv9Fyyb7qAOUg": {
+  "boot_epoch": 1795700579,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N5FSOpmVQfn913vS-": {
+  "boot_epoch": 1795700623,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7N5I-e3jO5Uxdp1Phq": {
+  "boot_epoch": 1795700633,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N5Trlp6B6vHQqLg09": {
+  "boot_epoch": 1795700682,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N5nUz__cjrRMy5A3C": {
+  "boot_epoch": 1795700766,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N6IMB4XjQWLT6j5BF": {
+  "boot_epoch": 1795700897,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N6Ku9NquH5UGMtYH6": {
+  "boot_epoch": 1795700907,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N6c5LZMlrMj1RMNSb": {
+  "boot_epoch": 1795700982,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N71aqJS8v-gaWQbaa": {
+  "boot_epoch": 1795701090,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N74e-J_BVpALyXCxp": {
+  "boot_epoch": 1795701103,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N78eFjAXhAFmHRvm6": {
+  "boot_epoch": 1795701119,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N7BGqQe1zqfeNx16O": {
+  "boot_epoch": 1795701130,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7N7IbvdWAFRyXX0qyt": {
+  "boot_epoch": 1795701160,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N7WHDUjdg2yB1tHGF": {
+  "boot_epoch": 1795701216,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7N8bHBooO21zuKExuC": {
+  "boot_epoch": 1795701502,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7N8dtZC4NpDOLE39Ab": {
+  "boot_epoch": 1795701513,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N8hwIbRpSKHJ67mCw": {
+  "boot_epoch": 1795701530,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N8kV2bpAT8ePcoLJB": {
+  "boot_epoch": 1795701540,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N8mvViUKZVDgV9LXZ": {
+  "boot_epoch": 1795701550,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7N8ykvXyi6d-C5M3N3": {
+  "boot_epoch": 1795701599,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7N98W1zGT3djF8DIBe": {
+  "boot_epoch": 1795701643,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P7N9Dq2q7nOw0eNzTIS": {
+  "boot_epoch": 1795701665,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 12
+ },
+ "-P7NBMvdgjV_CTjivwR2": {
+  "boot_epoch": 1795702226,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 60
+ },
+ "-P7NBvdgAcjCMNXnScCO": {
+  "boot_epoch": 1795702372,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7NCP8rVKVfMBUaEd0Q": {
+  "boot_epoch": 1795702497,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NCm7NCgD95QXXtmAd": {
+  "boot_epoch": 1795702596,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "PANIC",
+  "uptime_s": 16
+ },
+ "-P7ND5B66Q-Gc29IBDWG": {
+  "boot_epoch": 1795702678,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NDZTFJsVzA43iXYNr": {
+  "boot_epoch": 1795702802,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NDd1Q_VYHwm0jZ2AV": {
+  "boot_epoch": 1795702820,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NDrISESs4z73me7fe": {
+  "boot_epoch": 1795702879,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NDupsYRfq9zPkZSX1": {
+  "boot_epoch": 1795702893,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NEFMXymoADgR_ts0n": {
+  "boot_epoch": 1795702982,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NEICKcX2f_qOmFq9L": {
+  "boot_epoch": 1795702993,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7NEOEZXhalN6ZUYORe": {
+  "boot_epoch": 1795703018,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NEVbR_j0RE7gcYyv7": {
+  "boot_epoch": 1795703048,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NE_SjEoXO7M6G8TzF": {
+  "boot_epoch": 1795703068,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NEc0sWwHBSdMYRaln": {
+  "boot_epoch": 1795703079,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NEf1lNA4qOyHTyzwu": {
+  "boot_epoch": 1795703091,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NEsptcCgUNL5o2U8G": {
+  "boot_epoch": 1795703147,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NEvOXMUubIF9yvKfA": {
+  "boot_epoch": 1795703158,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NEzHS8JFwRAatV9yr": {
+  "boot_epoch": 1795703174,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NFAKaG7eBAV6n5HoC": {
+  "boot_epoch": 1795703223,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 15
+ },
+ "-P7NFEq8qCyrwqJ4utNU": {
+  "boot_epoch": 1795703242,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NFY8F1xrSf3HDFY70": {
+  "boot_epoch": 1795703321,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NFaFOwlikdwUlulm9": {
+  "boot_epoch": 1795703333,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NG-EH_vxEPcQt_NwU": {
+  "boot_epoch": 1795703440,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NG7gkj12udP27dse9": {
+  "boot_epoch": 1795703475,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NGG5prTyTyHrGXQn7": {
+  "boot_epoch": 1795703509,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NGJ75xfQG3Swv2QZn": {
+  "boot_epoch": 1795703521,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NGM2CdsaIqTVq8nka": {
+  "boot_epoch": 1795703533,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7NGOaxwuA1CqsC2x4C": {
+  "boot_epoch": 1795703544,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NGRi-jSbgE3ygU4fM": {
+  "boot_epoch": 1795703556,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NGVhG105srvzGf5ws": {
+  "boot_epoch": 1795703573,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NGe7LUGXtxhK5ENtY": {
+  "boot_epoch": 1795703611,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NGhd9_L8FeSI06mqv": {
+  "boot_epoch": 1795703626,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NGqD1vDK8g-QSF0lc": {
+  "boot_epoch": 1795703661,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 11
+ },
+ "-P7NH-5yKXYFo7QPEZ9j": {
+  "boot_epoch": 1795703701,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NH2bKVToLo1b-h1Lr": {
+  "boot_epoch": 1795703716,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NHDRDu64LnP9VW74Z": {
+  "boot_epoch": 1795703760,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NHFxzO-TU-jQ_HaSQ": {
+  "boot_epoch": 1795703770,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NHqkSTmv5uVONk79F": {
+  "boot_epoch": 1795703925,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 12
+ },
+ "-P7NI6C0BouhX1vgiqsJ": {
+  "boot_epoch": 1795703993,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NIKiYRv6CbeyOeEBB": {
+  "boot_epoch": 1795704052,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NINjOK5NTTUzuzdsQ": {
+  "boot_epoch": 1795704064,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NIQch24GxGNNXefY8": {
+  "boot_epoch": 1795704076,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NIThlTv9AiOd7WmEk": {
+  "boot_epoch": 1795704089,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NIWEhBK4xPazls0vT": {
+  "boot_epoch": 1795704099,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NI_dHM7sfHLSCWnvx": {
+  "boot_epoch": 1795704117,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NJ4VXPGqAEAvcppgE": {
+  "boot_epoch": 1795704248,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NJNV4mMGnU0ZkGR2R": {
+  "boot_epoch": 1795704326,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 10
+ },
+ "-P7NJTzfEOJJrYDnnw8r": {
+  "boot_epoch": 1795704352,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NJXkZ6dZwIBGnLgeH": {
+  "boot_epoch": 1795704368,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NJalAjTnvKNh4C_XM": {
+  "boot_epoch": 1795704384,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NJdZZJ1SGf4FYMXJ2": {
+  "boot_epoch": 1795704396,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NJg76t_6-A-V6xLFP": {
+  "boot_epoch": 1795704406,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NJijOCQfOo6g8D_zh": {
+  "boot_epoch": 1795704417,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NJlnoJ2bD2fDOFzco": {
+  "boot_epoch": 1795704429,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NKMxW3S1HgPNP3ftL": {
+  "boot_epoch": 1795704586,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NKQ1qg11lKytHipzf": {
+  "boot_epoch": 1795704598,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NKS_VIfW6i0vSzoWC": {
+  "boot_epoch": 1795704609,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NKVNS2SrP-iXTNKl-": {
+  "boot_epoch": 1795704620,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 8
+ },
+ "-P7NKYtZxGPdxOWJVu8l": {
+  "boot_epoch": 1795704634,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NKdvricSK_UUIwN_3": {
+  "boot_epoch": 1795704659,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NKiK0wnridpu8dDqk": {
+  "boot_epoch": 1795704677,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "PANIC",
+  "uptime_s": 7
+ },
+ "-P7NKnxsyipYlx0J_wmJ": {
+  "boot_epoch": 1795704700,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NLFa_QlMLXj8yI13y": {
+  "boot_epoch": 1795704817,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NLINMRNV-NRdFKdFb": {
+  "boot_epoch": 1795704829,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NLL-g-kYrJDVIVntw": {
+  "boot_epoch": 1795704840,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NLOXdblrJ2XMCrvZp": {
+  "boot_epoch": 1795704854,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "PANIC",
+  "uptime_s": 11
+ },
+ "-P7NLfGsPVxNDf1Pvr72": {
+  "boot_epoch": 1795704927,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NLiKddvtMqoZQeeRg": {
+  "boot_epoch": 1795704939,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NLvCy645eZOp8xJwv": {
+  "boot_epoch": 1795704992,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "PANIC",
+  "uptime_s": 9
+ },
+ "-P7NLxzArffWdANDU66h": {
+  "boot_epoch": 1795705003,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NM2nQefC8aGXrEVvK": {
+  "boot_epoch": 1795705027,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NN-9PvOLNIaxf50Ii": {
+  "boot_epoch": 1795705274,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7NNAUvjeBCtZ57Nbpo": {
+  "boot_epoch": 1795705321,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NNJqmJKxkipx_3QW9": {
+  "boot_epoch": 1795705359,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NNNV5he7aAFsB0CZw": {
+  "boot_epoch": 1795705374,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 9
+ },
+ "-P7NNQ15mDj3GBGBiV9h": {
+  "boot_epoch": 1795705385,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NNTX7CzzBDabhNtL2": {
+  "boot_epoch": 1795705399,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NN_YilTyPJwuEbCxf": {
+  "boot_epoch": 1795705428,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NNdYAP8_4HUS06Te9": {
+  "boot_epoch": 1795705444,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NNsUg2jwtiB4GzgaH": {
+  "boot_epoch": 1795705505,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NODB8ZvCD63NQdDk9": {
+  "boot_epoch": 1795705594,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NOYZ53l76ZgwwwprT": {
+  "boot_epoch": 1795705682,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NOcme-UD_i9OYNkCQ": {
+  "boot_epoch": 1795705703,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 7
+ },
+ "-P7NOhIV8gSK4Vxa8ctz": {
+  "boot_epoch": 1795705722,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "INT_WDT",
+  "uptime_s": 6
+ },
+ "-P7NP23vHY8dVzJvwEp-": {
+  "boot_epoch": 1795705811,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 8
+ },
+ "-P7NY1_8jeQBfwX33XOM": {
+  "boot_epoch": 1795708159,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 10
+ },
+ "-P7NhAo4rgXjehldSBPL": {
+  "boot_epoch": 1795710820,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7Nkgvqs2-32PBlxvT6": {
+  "boot_epoch": 1795711750,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 14
+ },
+ "-P7NlXdfZwyGZq4UitWV": {
+  "boot_epoch": 1795711969,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P7NuTfdbh7g_cFUdALX": {
+  "boot_epoch": 1795714298,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7O-BRtE8hyFgwDeunP": {
+  "boot_epoch": 1795715828,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7OD1av5kiopCbzgSoj": {
+  "boot_epoch": 1795719439,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7OKrGXOCFKhCjx3VO-": {
+  "boot_epoch": 1795721491,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7OPTqVIhor7NZQlGtY": {
+  "boot_epoch": 1795722702,
+  "fw": "v1.6-nx",
+  "last_stage": 2,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7OXYvUneD4E7NS-IDE": {
+  "boot_epoch": 1795724827,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7Oh84mlhF54Yo_tcKi": {
+  "boot_epoch": 1795727593,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 9
+ },
+ "-P7P2UREa4WxuDuTCTc7": {
+  "boot_epoch": 1795733452,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P7PIK0FlAlzpCk4AyB-": {
+  "boot_epoch": 1795737601,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 9
+ },
+ "-P7PNWYIPkDAn3XXiX13": {
+  "boot_epoch": 1795738966,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 9
+ },
+ "-P7PTVpM_pxrdppQPp82": {
+  "boot_epoch": 1795740532,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P7PWE_a3gtCiFWyOnqy": {
+  "boot_epoch": 1795741251,
+  "fw": "v1.6-nx",
+  "last_stage": 99,
+  "reset_reason": "POWER_ON",
+  "uptime_s": 11
+ },
+ "-P7PgaZvM1SFBB5Pz4u7": {
+  "boot_epoch": 1795744173,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7PhmQl5goCBGuXPm3j": {
+  "boot_epoch": 1795744539,
+  "fw": "v1.6-nx",
+  "last_stage": 2,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7PjkkmZA3hsXIFRkXN": {
+  "boot_epoch": 1795745047,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 49
+ },
+ "-P7PksJEL1DvsYMs_IsQ": {
+  "boot_epoch": 1795745348,
+  "fw": "v1.6-nx",
+  "last_stage": 0,
+  "reset_reason": "PANIC",
+  "uptime_s": 15
+ },
+ "-P7Pr381CHBfpOkk-NLB": {
+  "boot_epoch": 1795746970,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7PtQoOr6Q87Ax_ovWW": {
+  "boot_epoch": 1795747593,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 8
+ },
+ "-P7Pw0ofi75heoMaFaF5": {
+  "boot_epoch": 1795748273,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 17
+ },
+ "-P7PyBH0hfK0VS413QaY": {
+  "boot_epoch": 1795748839,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 14
+ },
+ "-P7Q8mCO44kYmhh58muO": {
+  "boot_epoch": 1795751879,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7QFLL4jo9B-2HPuSY0": {
+  "boot_epoch": 1795753597,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7QI209rZ_H4-vWtekn": {
+  "boot_epoch": 1795754307,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7QIXrg8WyN9p_ycQVz": {
+  "boot_epoch": 1795754437,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7QJ0sUoy3eMIgCoBw1": {
+  "boot_epoch": 1795754564,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 14
+ },
+ "-P7QOag9UwKuSqvF-DSN": {
+  "boot_epoch": 1795756024,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 7
+ },
+ "-P7QOropGVsAEhUz_pWd": {
+  "boot_epoch": 1795756096,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7RZNzWsfjU5WmsI2kw": {
+  "boot_epoch": 1795775592,
+  "fw": "v1.6-nx",
+  "last_stage": 3,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ },
+ "-P7SRDEgjP7ewhMK5sIu": {
+  "boot_epoch": 1795790369,
+  "fw": "v1.6-nx",
+  "last_stage": 1,
+  "reset_reason": "TASK_WDT",
+  "uptime_s": 6
+ }
+}

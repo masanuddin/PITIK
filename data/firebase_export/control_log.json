@@ -1,0 +1,443 @@
+{
+ "-Ox97kw08hRLDdKRDPmW": {
+  "epoch": 1783655239,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 77.2
+ },
+ "-OxA6FqZXl10xkgLitFz": {
+  "epoch": 1783671623,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 73
+ },
+ "-OxA6PYRiITQHtjvOc_3": {
+  "epoch": 1783671662,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 78.4
+ },
+ "-OxA7nrGkBsrG5tcQQK8": {
+  "epoch": 1783672028,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 79.7
+ },
+ "-OxA8b61hbiEsLdjg7hd": {
+  "epoch": 1783672238,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 74.9
+ },
+ "-OxAKpl-n4JoJPJamWBm": {
+  "epoch": 1783675444,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.4
+ },
+ "-OxAM-vE_W8SfA5f-KO5": {
+  "epoch": 1783675752,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.5
+ },
+ "-OxAM3gtQ3zosz8xzQMV": {
+  "epoch": 1783675767,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.7
+ },
+ "-OxAM4rN-zjJa_G2krv2": {
+  "epoch": 1783675772,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.7
+ },
+ "-OxAM65UjcbQMM3LeZNv": {
+  "epoch": 1783675777,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.7
+ },
+ "-OxAM7IJM1EWRfgL1Ge-": {
+  "epoch": 1783675782,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.7
+ },
+ "-OxAMEdPE_4AauLp6Bg1": {
+  "epoch": 1783675812,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.7
+ },
+ "-OxAMUVsVmCAkds7myw7": {
+  "epoch": 1783675877,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.7
+ },
+ "-OxAMVhwJoU9aeod6Z54": {
+  "epoch": 1783675882,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.7
+ },
+ "-OxAOiMfVN3MUL2K6Dwf": {
+  "epoch": 1783676462,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.9
+ },
+ "-OxAOjY5vQu2hUU6Wny1": {
+  "epoch": 1783676467,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 71.8
+ },
+ "-OxASbWRm6elONXjgJvj": {
+  "epoch": 1783677483,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 73.1
+ },
+ "-Oyb14y0c_k9VMKs8_uh": {
+  "epoch": 1785213771,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 74.5
+ },
+ "-Oyb1A29MaXfYgE5cCsW": {
+  "epoch": 1785213792,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 74.5
+ },
+ "-P6hfJqys0l6VYGZLcGY": {
+  "epoch": 1794988920,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 75
+ },
+ "-P6nA5L7vZYM0ssyJDRt": {
+  "epoch": 1795081135,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 68.8
+ },
+ "-P6nBUOBXsOtTk_iwvI-": {
+  "epoch": 1795081499,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 68.7
+ },
+ "-P6nC4KDDuVUXqhamfyu": {
+  "epoch": 1795081655,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 68.8
+ },
+ "-P76hWMZugpF9bC7Fw8w": {
+  "epoch": 1795425703,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 75.1
+ },
+ "-P76nPYeXDdL7pZpZDdz": {
+  "epoch": 1795427248,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 72.9
+ },
+ "-P7AavG-gZVp1yHgRrbX": {
+  "epoch": 1795491083,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 75.2
+ },
+ "-P7AbEDfWOW7IVHsB_vA": {
+  "epoch": 1795491165,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 80.3
+ },
+ "-P7AcSoy0LB6aL7fs94I": {
+  "epoch": 1795491486,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 77
+ },
+ "-P7BZuTnYRjm6WaogXBK": {
+  "epoch": 1795507332,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 75.1
+ },
+ "-P7Ba-22p0EdacYsx8Li": {
+  "epoch": 1795507617,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 80.4
+ },
+ "-P7BbIYfdf7E5niZivrU": {
+  "epoch": 1795507959,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 77
+ },
+ "-P7BcwXSpCWuZHUUTsFJ": {
+  "epoch": 1795508389,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 72.9
+ },
+ "-P7Bl5xnskKexMae0OTy": {
+  "epoch": 1795510529,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 75.3
+ },
+ "-P7Bm-E-cWTXkJpfVYNi": {
+  "epoch": 1795510764,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 80.2
+ },
+ "-P7Bmjq24brKJQRa2mPb": {
+  "epoch": 1795510959,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 76.9
+ },
+ "-P7Bnc1dTe5ZEFZ5rnGe": {
+  "epoch": 1795511189,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 72.9
+ },
+ "-P7BsiMMY8cFpYxzaLRE": {
+  "epoch": 1795512526,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 75.1
+ },
+ "-P7Bt-jRtYJdRclDTxCz": {
+  "epoch": 1795512601,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 80
+ },
+ "-P7Bto7CuJfWOZqLXnf_": {
+  "epoch": 1795512811,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 76.8
+ },
+ "-P7BuQIN9XanKzanpc_c": {
+  "epoch": 1795512972,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 72.9
+ },
+ "-P7MlFpWLTS3fCLOh5zW": {
+  "epoch": 1795695119,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 80.1
+ },
+ "-P7MoycCBltMGdLbkRGh": {
+  "epoch": 1795696093,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 77
+ },
+ "-P7N3yH-MDRoGFK0ade-": {
+  "epoch": 1795700286,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 80
+ },
+ "-P7N5PdUJwdIKHpO3xw5": {
+  "epoch": 1795700664,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 59
+ },
+ "-P7N5Qri5rJIaODwQ6tU": {
+  "epoch": 1795700669,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 81.1
+ },
+ "-P7N5kGMHFbH16YHAjJJ": {
+  "epoch": 1795700753,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 59.2
+ },
+ "-P7N5lUKlCHv1BZdjqFP": {
+  "epoch": 1795700758,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 81.1
+ },
+ "-P7N7FdY5LmxeKg7TWUt": {
+  "epoch": 1795701148,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 16.9
+ },
+ "-P7N7GUYpdFehi1Z8fYm": {
+  "epoch": 1795701151,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 81.5
+ },
+ "-P7N7gZLc_YURP4JnIfG": {
+  "epoch": 1795701262,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 16.9
+ },
+ "-P7N7i7yAHRo4WiXXrzm": {
+  "epoch": 1795701269,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 81.5
+ },
+ "-P7N9E4uyH_Uj4dS8ZK_": {
+  "epoch": 1795701666,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 0
+ },
+ "-P7N9FfMoU3MTnGfUWfI": {
+  "epoch": 1795701672,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 82
+ },
+ "-P7NCLvuZUrmzMCK2Ta3": {
+  "epoch": 1795702484,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": 16.2
+ },
+ "-P7NCN8gz5xrAQWR6km8": {
+  "epoch": 1795702489,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 82.6
+ },
+ "-P7NG_Gz4WgugF6DzMCZ": {
+  "epoch": 1795703592,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": -214454.5
+ },
+ "-P7NGaVS-iAS8aq3IEPA": {
+  "epoch": 1795703596,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 83.1
+ },
+ "-P7NL-mhAwDmNBAIafpv": {
+  "epoch": 1795704753,
+  "event": "all_off",
+  "fan": false,
+  "pump": false,
+  "thi": -215302
+ },
+ "-P7NL1-9eWE6jeYF52_r": {
+  "epoch": 1795704758,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 83.6
+ },
+ "-P7NMYJpupBMeU7_XOZr": {
+  "epoch": 1795705156,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 83.6
+ },
+ "-P7NRrKGlAlLaOhstG-q": {
+  "epoch": 1795706549,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 76.9
+ },
+ "-P7NXLBx32ry_LAoor-y": {
+  "epoch": 1795707986,
+  "event": "fan_pump_on",
+  "fan": true,
+  "pump": true,
+  "thi": 80.1
+ },
+ "-P7RsGREUPj97IYOyX4Q": {
+  "epoch": 1795780843,
+  "event": "fan_on",
+  "fan": true,
+  "pump": false,
+  "thi": 77
+ }
+}
