@@ -1,5 +1,5 @@
 // PitikRepository — SATU-SATUNYA akses Firebase RTDB di aplikasi.
-// Kontrak data: CLAUDE.md §2 (firmware v8.4).
+// Kontrak data: docs/DOCUMENTATION.md §3 (firmware v8.4).
 //   - Baca : /sensor_data, /controls, /history, .info/serverTimeOffset
 //   - Tulis: HANYA /controls (app tidak pernah menulis /sensor_data,
 //            /history, /control_log)

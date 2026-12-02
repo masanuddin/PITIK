@@ -1,57 +1,61 @@
-# Review Batch 4 — Pengaturan
+# Review Batch 4 — Settings
 
-Status: arah visual & behavior **disetujui**, dengan koreksi copy final (lihat di bawah).
+Status: visual direction & behaviour **approved**, with final copy corrections (see below).
 
-> **Catatan:** capture di folder ini dirender SEBELUM koreksi copy final dan belum
-> dirender ulang. Perbedaan dengan kode saat ini:
-> - Sukses simpan: "Perubahan disimpan." (±5 detik), tanpa baris detail nilai.
-> - Sedang menyimpan: "Menyimpan perubahan…"; gagal: "Gagal menyimpan perubahan. Periksa koneksi."
-> - Helper statis di bawah tombol simpan & reset jadwal: "Perangkat akan menggunakan
->   pengaturan ini saat tersambung."
-> - "Interval Update" tidak ditampilkan lagi (b4_09, b4_10 masih menampilkannya).
-> - Keterangan Nama Kandang: "Label tampilan aplikasi".
+> **Note:** the captures in this folder were rendered BEFORE the final copy corrections and have
+> not been re-rendered. Differences from the current code:
+> - Save success: "Changes saved." (about 5 seconds), without a line of value details.
+> - Saving: "Saving changes…"; failure: "Failed to save changes. Check the connection."
+> - Static helper below the save and schedule-reset buttons: "The device will use these
+>   settings when connected."
+> - "Update Interval" is no longer shown (b4_09 and b4_10 still show it).
+> - Cage Name description: "App display label".
+>
+> (The app UI itself shows these texts in Indonesian.)
 
-## Metode render
+## Rendering method
 
-- Render offscreen lewat `flutter test` (mesin Flutter, Skia) — **bukan** browser dan
-  **bukan** perangkat Android nyata. Tidak bisa dipakai sebagai bukti performa.
-- Widget produksi yang sama (`SettingsScreen`, `PitikBottomNav`) dengan data & tulisan
-  simulasi dari `lib/preview/` — tanpa Firebase. Simpan ambang/jadwal hanya mengubah
-  stream `/controls` palsu.
-- Data sintetis: nomor HP `+6281200001234` (bukan nomor nyata), Device ID `SIMULASI-01`,
-  firmware `8.4`, uptime 2 jam 17 menit. SharedPreferences kosong (nilai default).
-- Font: Roboto (regular/medium/bold) & Material Icons dari cache Flutter SDK.
-- Rasio piksel 2×; simulasi inset sistem 24 dp atas dan 24 dp bawah.
-- Jam simulasi: 4 Okt 2026 16:20:05 WIB.
+- Offscreen rendering through `flutter test` (Flutter engine, Skia) — **not** a browser and
+  **not** a real Android device. Cannot be used as evidence of performance.
+- The same production widgets (`SettingsScreen`, `PitikBottomNav`) with simulated data and writes
+  from `lib/preview/` — without Firebase. Saving thresholds/schedule only changes
+  a fake `/controls` stream.
+- Synthetic data: phone number `+6281200001234` (not a real number), Device ID `SIMULASI-01`,
+  firmware `8.4`, uptime 2 hours 17 minutes. SharedPreferences empty (default values).
+- Fonts: Roboto (regular/medium/bold) & Material Icons from the Flutter SDK cache.
+- Pixel ratio 2×; simulated system insets of 24 dp at the top and 24 dp at the bottom.
+- Simulated clock: 4 Oct 2026 16:20:05 WIB.
 
-## Daftar capture
+## Captures
 
-| File | Viewport (dp) | Skala teks | Keadaan |
+| File | Viewport (dp) | Text scale | State |
 |---|---|---|---|
-| b4_01_393x852_t100_peternak_atas | 393×852 | 100% | Akun (nomor disamarkan, Terverifikasi) + Perangkat |
-| b4_02_393x852_t100_koneksi | 393×852 | 100% | Koneksi + Ambang THI tanpa perubahan |
-| b4_03_393x852_t100_ambang_tanpa-perubahan | 393×852 | 100% | "Tidak ada perubahan", tombol simpan nonaktif |
-| b4_04_393x852_t100_ambang_draft | 393×852 | 100% | Draft "Belum disimpan" + nilai tersimpan |
-| b4_05_393x852_t100_ambang_menyimpan | 393×852 | 100% | Menyimpan… |
-| b4_06_393x852_t100_ambang_disimpan | 393×852 | 100% | "Pengaturan disimpan. Menunggu perangkat menerapkan perubahan." |
-| b4_07_393x852_t100_ambang_gagal | 393×852 | 100% | Gagal simpan; draft dipertahankan |
-| b4_08_393x852_t100_jadwal-pakan | 393×852 | 100% | Jadwal pakan + pakan terakhir + reset |
-| b4_09_393x852_t100_preferensi-placeholder | 393×852 | 100% | Placeholder nonaktif "Belum tersedia"; Interval Update info statis |
-| b4_10_393x852_t100_bawah-info-keluar | 393×852 | 100% | Info, Keluar dari Akun, footer versi |
-| b4_11_393x852_t100_tamu_atas | 393×852 | 100% | Mode tamu |
-| b4_12_393x852_t100_tamu_ambang | 393×852 | 100% | Tamu: ambang & jadwal terkunci, alasan terbaca |
-| b4_13_393x852_t100_data-lama_server-terhubung | 393×852 | 100% | Perangkat offline, server terhubung; "Nilai dari laporan terakhir perangkat" |
-| b4_14_360x800_t100_peternak_atas | 360×800 | 100% | Navigasi 1 baris |
-| b4_15_360x800_t200_ambang | 360×800 | 200% | Ambang, teks 200% |
-| b4_16_360x800_t200_koneksi | 360×800 | 200% | Koneksi, teks 200% |
-| b4_17_360x800_t200_bawah | 360×800 | 200% | Keluar & footer di atas navigasi |
+| b4_01_393x852_t100_peternak_atas | 393×852 | 100% | Account (masked number, Verified) + Device |
+| b4_02_393x852_t100_koneksi | 393×852 | 100% | Connection + THI thresholds without changes |
+| b4_03_393x852_t100_ambang_tanpa-perubahan | 393×852 | 100% | "No changes", save button disabled |
+| b4_04_393x852_t100_ambang_draft | 393×852 | 100% | Draft "Not saved" + saved value |
+| b4_05_393x852_t100_ambang_menyimpan | 393×852 | 100% | Saving… |
+| b4_06_393x852_t100_ambang_disimpan | 393×852 | 100% | "Settings saved. Waiting for the device to apply the changes." |
+| b4_07_393x852_t100_ambang_gagal | 393×852 | 100% | Save failed; draft kept |
+| b4_08_393x852_t100_jadwal-pakan | 393×852 | 100% | Feeding schedule + last feed + reset |
+| b4_09_393x852_t100_preferensi-placeholder | 393×852 | 100% | Disabled "Not available yet" placeholders; Update Interval static info |
+| b4_10_393x852_t100_bawah-info-keluar | 393×852 | 100% | Info, Sign Out, version footer |
+| b4_11_393x852_t100_tamu_atas | 393×852 | 100% | Guest mode |
+| b4_12_393x852_t100_tamu_ambang | 393×852 | 100% | Guest: thresholds & schedule locked, reason readable |
+| b4_13_393x852_t100_data-lama_server-terhubung | 393×852 | 100% | Device offline, server connected; "Value from the device's last report" |
+| b4_14_360x800_t100_peternak_atas | 360×800 | 100% | Navigation in one row |
+| b4_15_360x800_t200_ambang | 360×800 | 200% | Thresholds, 200% text |
+| b4_16_360x800_t200_koneksi | 360×800 | 200% | Connection, 200% text |
+| b4_17_360x800_t200_bawah | 360×800 | 200% | Sign Out & footer above the navigation |
 
-## Keterbatasan
+File names keep the original Indonesian words (`ambang` = threshold, `jadwal-pakan` = feeding schedule, `koneksi` = connection, `peternak` = farmer, `tamu` = guest).
 
-- Belum diverifikasi di perangkat Android nyata (DPI, font OEM, TalkBack, time picker
-  sistem, keyboard input jam).
-- Versi "PITIK v1.0.0" masih teks tetap (sama dengan `pubspec.yaml` 1.0.0+1); belum
-  dibaca otomatis karena tidak ada paket info aplikasi di dependensi.
-- Banner tamu memakai komponen lama `GuestBanner` (dipakai bersama Kontrol; tidak diubah).
-- Di preview, tombol "Keluar"/"Masuk dengan No. HP" memanggil AuthService produksi;
-  tanpa Firebase.initializeApp panggilan itu gagal — tidak ada efek ke akun mana pun.
+## Limitations
+
+- Not yet verified on a real Android device (DPI, OEM fonts, TalkBack, system
+  time picker, keyboard time input).
+- The "PITIK v1.0.0" version is still fixed text (same as `pubspec.yaml` 1.0.0+1); it is
+  not read automatically because no package-info dependency is included.
+- The guest banner uses the older `GuestBanner` component (shared with Control; not changed).
+- In the preview, the "Sign Out"/"Sign in with phone number" buttons call the production AuthService;
+  without Firebase.initializeApp that call fails — it has no effect on any account.

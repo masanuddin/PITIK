@@ -1,31 +1,33 @@
-# Review Batch 1 — Dashboard & Navigasi Bawah
+# Review Batch 1 — Dashboard & Bottom Navigation
 
-Status: **review visual masih pending** (belum disetujui).
+Status: **visual review pending** (not yet approved).
 
-## Metode render
+## Rendering method
 
-- Render offscreen lewat `flutter test` (mesin Flutter, Skia) — **bukan** Chrome/Edge
-  dan **bukan** perangkat Android nyata. Tidak bisa dipakai sebagai bukti performa.
-- Widget produksi yang sama (`DashboardScreen`, `PitikBottomNav`) dengan data simulasi
-  dari `lib/preview/preview_device.dart` — tanpa Firebase.
-- Font: Roboto (regular/medium/bold) & Material Icons dari cache Flutter SDK.
-- Rasio piksel 2×; simulasi inset sistem 24 dp atas dan 24 dp bawah.
-- Jam simulasi: 4 Okt 2026 16:20:05 WIB.
+- Offscreen rendering through `flutter test` (Flutter engine, Skia) — **not** Chrome/Edge
+  and **not** a real Android device. Cannot be used as evidence of performance.
+- The same production widgets (`DashboardScreen`, `PitikBottomNav`) with simulated data
+  from `lib/preview/preview_device.dart` — without Firebase.
+- Fonts: Roboto (regular/medium/bold) & Material Icons from the Flutter SDK cache.
+- Pixel ratio 2×; simulated system insets of 24 dp at the top and 24 dp at the bottom.
+- Simulated clock: 4 Oct 2026 16:20:05 WIB.
 
-## Daftar capture
+## Captures
 
-| File | Viewport (dp) | Skala teks | Keadaan | Catatan |
+| File | Viewport (dp) | Text scale | State | Notes |
 |---|---|---|---|---|
-| b1_01_360x800_t100_online_atas_nav-normal | 360×800 | 100% | Online | Navigasi 1 baris |
-| b1_02_360x800_t110_online_atas_nav-fallback | 360×800 | 110% | Online | Fallback grid 2×2 (label "Pengaturan" tidak muat di 1 baris) |
-| b1_03_360x800_t150_online_atas_nav-fallback | 360×800 | 150% | Online | Fallback grid 2×2 |
-| b1_04_360x800_t200_online_bawah_nav-fallback | 360×800 | 200% | Online | Bagian bawah; konten terakhir di atas navigasi |
+| b1_01_360x800_t100_online_atas_nav-normal | 360×800 | 100% | Online | Navigation in one row |
+| b1_02_360x800_t110_online_atas_nav-fallback | 360×800 | 110% | Online | Fallback 2×2 grid (the "Pengaturan" label does not fit in one row) |
+| b1_03_360x800_t150_online_atas_nav-fallback | 360×800 | 150% | Online | Fallback 2×2 grid |
+| b1_04_360x800_t200_online_bawah_nav-fallback | 360×800 | 200% | Online | Bottom part; last content above the navigation |
 | b1_05_393x852_t100_online_atas | 393×852 | 100% | Online | |
-| b1_06_393x852_t100_online_bawah | 393×852 | 100% | Online | Bagian bawah (THI Monitor) |
-| b1_07_393x852_t100_serverError-dataFresh_atas | 393×852 | 100% | Server error, data masih baru | Setelah tap "Sambungkan Ulang" |
-| b1_08_393x852_t100_stale_atas | 393×852 | 100% | Data lama (offline) | |
+| b1_06_393x852_t100_online_bawah | 393×852 | 100% | Online | Bottom part (THI Monitor) |
+| b1_07_393x852_t100_serverError-dataFresh_atas | 393×852 | 100% | Server error, data still fresh | After tapping "Sambungkan Ulang" (Reconnect) |
+| b1_08_393x852_t100_stale_atas | 393×852 | 100% | Stale data (offline) | |
 
-## Keterbatasan
+File names keep the original Indonesian words (`atas` = top, `bawah` = bottom).
 
-- Render tes tidak memakai font fallback sistem; karena itu teks "NH₃" diganti "NH3".
-- Belum diverifikasi di perangkat Android nyata (DPI, font OEM, gesture bar asli).
+## Limitations
+
+- The test renderer does not use system fallback fonts; therefore "NH₃" is rendered as "NH3".
+- Not yet verified on a real Android device (DPI, OEM fonts, real gesture bar).

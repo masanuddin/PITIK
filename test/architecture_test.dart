@@ -1,4 +1,4 @@
-// Tes arsitektur: menjaga aturan CLAUDE.md §5 dengan memeriksa kode sumber.
+// Tes arsitektur: menjaga aturan arsitektur (docs/DOCUMENTATION.md §1) dengan memeriksa kode sumber.
 //   - Semua akses Firebase RTDB hanya lewat PitikRepository.
 //   - App hanya menulis ke /controls (tidak ke /sensor_data, /history, /control_log).
 //   - Field lama yang sudah tidak dikirim firmware tidak dibaca lagi.

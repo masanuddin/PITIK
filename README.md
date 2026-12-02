@@ -3,7 +3,7 @@
 
   # PITIK
 
-  **Sistem Monitoring & Kontrol Kandang Burung Puyuh Berbasis IoT**
+  **IoT Monitoring and Climate-Control System for Quail Farming**
 
   [![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?style=flat-square&logo=flutter)](https://flutter.dev)
   [![Firebase](https://img.shields.io/badge/Firebase-Realtime%20DB-FFCA28?style=flat-square&logo=firebase)](https://firebase.google.com)
@@ -11,350 +11,175 @@
   [![Dart](https://img.shields.io/badge/Dart-3.11-0175C2?style=flat-square&logo=dart)](https://dart.dev)
   [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-  *Pantau suhu, kelembaban, dan kualitas udara kandang puyuhmu secara real-time dari mana saja.*
+  *Monitor temperature, humidity and air quality in a quail house in real time, and control the fan, pump and feeder from anywhere.*
 
 </div>
 
 ---
 
-## Tentang PITIK
+## About
 
-PITIK adalah aplikasi mobile berbasis Flutter yang terhubung langsung dengan perangkat ESP32 melalui Firebase Realtime Database. Aplikasi ini dirancang khusus untuk peternak burung puyuh agar dapat memantau dan mengontrol kondisi kandang secara remote -- mulai dari suhu, kelembaban, kadar amonia (NH₃), hingga kendali perangkat seperti kipas, pompa air, dan auto-feeder.
+PITIK is an ESP32-based climate-control system for quail farming. A DHT22 sensor and an ammonia gas sensor feed a Temperature Humidity Index (THI) controller that switches a fan and an evaporative-cooling pump. The system can be operated from two interfaces: a Flutter mobile app (through Firebase Realtime Database) and a Nextion touch panel at the cage, which keeps working without internet.
 
-### Mengapa PITIK?
+The project was earlier named **SmartQuail**; some file and firmware names keep that name.
 
-Burung puyuh sangat sensitif terhadap perubahan suhu dan kelembaban. THI (Temperature Humidity Index) di atas 78 dapat menyebabkan *heat stress* yang berujung pada penurunan produksi telur hingga kematian. PITIK hadir sebagai solusi monitoring cerdas yang memberikan **notifikasi real-time** dan **kontrol perangkat** untuk menjaga kondisi kandang tetap optimal.
+This repository contains:
 
----
-
-## Fitur Utama
-
-### Dashboard
-- Monitoring real-time suhu, kelembaban, THI Index, dan kadar NH₃
-- Status koneksi ESP32 (Online/Offline)
-- Indikator zona bahaya berwarna (Normal / Warning / Danger)
-- Custom THI gauge dengan animasi
-
-### Riwayat Data
-- Grafik interaktif suhu, kelembaban, dan THI Index
-- Filter periode: 1 Jam, 24 Jam, 7 Hari, 30 Hari
-- Zone annotation visual Normal/Warning/Danger pada grafik THI
-- Statistik ringkasan (rata-rata, min, max, cooling events)
-
-### Kontrol Perangkat
-- Kontrol kipas ON/OFF manual
-- Kontrol pompa air ON/OFF
-- Auto-feeder trigger
-- Quick Presets: Semua OFF, Kipas Saja, Full Cool
-- Status real-time setiap perangkat
-
-### Pengaturan
-- Konfigurasi threshold THI (Normal, Warning, Danger) -- **tersimpan & diterapkan otomatis**
-- Pengaturan notifikasi
-- Manajemen akun + Logout
-- Preferensi bahasa & tema
-
-### Bantuan & Informasi
-- Panduan koneksi ESP32
-- Penjelasan indikator sensor
-- Kebijakan Privasi
+- the **Flutter app** (`lib/`, `test/`, platform folders),
+- the **ESP32 firmware**, both the current production build and the build used in the research paper (`firmware/`),
+- the **experiment data and analysis scripts** behind the paper (`data/`, `analysis/`).
 
 ---
 
-## Arsitektur Sistem
+## Research paper and reproducibility
+
+This repository accompanies:
+
+> R. Rudiansyah, M. Asanuddin, J. V. Moniaga and W. Budiharto, "PITIK: Pilot Engineering Validation of a Dual-Interface ESP32 IoT Climate-Control System for Quail Farming with Species-Specific THI Thresholds", manuscript PAPER024015-1 (under revision).
+
+The paper reports the firmware **v1.6-nx** prototype (classic ESP32, DHT22, MQ135, relay fan and pump, Nextion NX4827T043). It is a different hardware and firmware generation from the current production build (v8.4.2 on ESP32-S3). The exact paper version is preserved in the tag `v1.6-nx-paper`.
+
+| Path | Contents | Paper reference |
+|---|---|---|
+| `firmware/paper_v1.6-nx/SmartQuail_v1.6-nx4827/` | Firmware v1.6-nx used in all Session 2 tests (Arduino-ESP32 core 2.0.17, Firebase_ESP_Client by Mobizt). The source is kept byte-identical to the flashed build. | Section 2.2, Algorithm 1, Tables 2–3 |
+| `data/session1/` | Session 1 records (10 July 2026), including E2 sensor accuracy: 46 paired DHT22 / reference readings | Section 3.3, Table 7 |
+| `data/session2/` | Session 2 records (20–27 November 2026): E1, E1b, E3, E4, E5, E6 and the change log | Sections 3.2–3.7, Tables 6, 8–11, A1–A2 |
+| `data/firebase_export/` | Raw Firebase logs: `control_log`, `system_log`, `heartbeat_log`, `sync_log2`, `history` | Tables 8, 11, A2 |
+| `analysis/reproduce_stats.py` | Recomputes every statistic in the paper and redraws Figs. 6–7 from the data files | Sections 3.1–3.7 |
+
+### Reproducing the results
+
+```bash
+pip install -r analysis/requirements.txt
+python analysis/reproduce_stats.py \
+  --s1 data/session1/SmartQuail_Data_Template_pew1.xlsx \
+  --s2 data/session2/Pencatatan_Eksperimen_SmartQuail_Sesi_2.xlsx \
+  --out analysis/output
+```
+
+The script prints the values reported in the paper and writes Fig. 6 and Fig. 7 to `analysis/output/`. The only random element is a fixed seed used to spread the dots in Fig. 6.
+
+### Building the paper firmware
+
+1. Copy `firmware/paper_v1.6-nx/SmartQuail_v1.6-nx4827/secrets.example.h` to `secrets.h` in the same folder and fill in your Wi-Fi and Firebase values.
+2. In Arduino IDE, install **ESP32 core 2.0.17** (Firebase_ESP_Client does not build on core 3.x), the libraries *Firebase Arduino Client Library for ESP8266 and ESP32* (Mobizt), *DHT sensor library* and *RTClib* (Adafruit), select **ESP32 Dev Module**, and upload.
+
+Paper prototype wiring:
+
+| Component | ESP32 pin | Notes |
+|---|---|---|
+| DHT22 | GPIO 4 | Temperature and relative humidity |
+| MQ135 | GPIO 33 (ADC) | Ammonia indicator; linear ADC mapping, not calibrated ppm |
+| Fan relay | GPIO 26 | Active-LOW |
+| Pump relay | GPIO 27 | Active-LOW |
+| Nextion NX4827T043 | GPIO 16 (RX), GPIO 17 (TX) | Serial2, 9600 baud |
+| RTC DS1307 | SDA 21, SCL 22 | Fallback clock; NTP is primary |
+
+THI and control rule used in the paper:
 
 ```
-+-----------------+         +------------------+         +-----------------+
-|   ESP32 Device  | --WiFi--+  Firebase RTDB   |<--------+  PITIK App |
-|                 |         |                  |          |  (Flutter)      |
-|  * DHT22        |         |  /sensor_data    |          |                 |
-|  * MQ-135 (NH3) |         |  /controls       |          |  * Dashboard    |
-|  * MOSFET PWM   |         |  /history        |          |  * History      |
-|  * Relay Module |         |                  |          |  * Control      |
-+-----------------+         +------------------+          +-----------------+
-```
-
-### Alur Data
-
-```
-ESP32 --write--> /sensor_data       (temperature, humidity, thi, ammonia, relay_fan, relay_pump, online)
-ESP32 --write--> /history/YYYY-MM-DD/HH:MM/  (t: temp, h: hum, a: nh3, thi: thi, f: fan, p: pump)
-App   --write--> /controls          (fan, pump, feed_now)  --> ESP32 reads & executes
-App   --read---- /sensor_data, /history
-```
-
----
-
-## Struktur Project
-
-```
-SmartQuail/
-├── lib/
-│   ├── main.dart                    # Entry point, AuthWrapper, MainNavigation
-│   ├── firebase_options.dart        # Konfigurasi Firebase
-│   ├── models/
-│   │   └── sensor_data.dart         # Unified SensorData model dengan fromMap()
-│   ├── screens/
-│   │   ├── splash_screen.dart       # Splash screen animasi
-│   │   ├── login_screen.dart        # Login nomor telepon
-│   │   ├── otp_screen.dart          # Verifikasi OTP
-│   │   ├── dashboard_screen.dart    # Monitoring real-time
-│   │   ├── history_screen.dart      # Grafik riwayat data
-│   │   ├── control_screen.dart      # Kontrol perangkat manual
-│   │   ├── settings_screen.dart     # Pengaturan + threshold (persist)
-│   │   └── info_screen.dart         # Bantuan & kebijakan privasi
-│   ├── services/
-│   │   ├── api_service.dart         # Firebase CRUD + SensorData model
-│   │   ├── auth_service.dart        # Firebase Auth (Phone + Anonymous)
-│   │   └── history_service.dart     # History parsing & stats
-│   └── widgets/
-│       ├── auth_widgets.dart        # Apple-style form widgets
-│       ├── kpi_card.dart            # KPI metric card widget
-│       └── thi_gauge.dart           # Custom animated THI gauge
-├── esp32_pitik.ino             # Arduino IDE sketch untuk ESP32
-├── test/
-│   ├── services/
-│   │   ├── auth_service_test.dart   # 7 unit test formatPhoneNumber
-│   │   └── history_service_test.dart # 6 unit test HistoryData.isValid
-│   └── widget_test.dart             # 2 widget test
-├── .github/workflows/
-│   └── ci.yml                       # GitHub Actions CI
-├── assets/
-│   └── images/
-│       └── pitik.png                # App logo
-├── android/                         # Konfigurasi Android
-├── ios/                             # Konfigurasi iOS
-└── pubspec.yaml                     # Dependencies
+THI = (1.8·T + 32) − (0.55 − 0.0055·RH) · (1.8·T − 26)        T in °C, RH in %
+Fan:  ON at THI ≥ 75, OFF at THI ≤ 73
+Pump: ON at THI ≥ 80, OFF at THI ≤ 77        (checked every 5 s)
 ```
 
 ---
 
-## Tech Stack
+## Current system (production build)
 
-| Layer | Teknologi |
-|-------|-----------|
-| **Mobile App** | Flutter 3.x + Dart 3.11 |
-| **Database** | Firebase Realtime Database |
-| **Autentikasi** | Firebase Authentication (Phone OTP + Anonymous) |
-| **Crash Reporting** | Firebase Crashlytics |
-| **Persistence** | SharedPreferences |
-| **Charts** | fl_chart |
-| **IoT Hardware** | ESP32 + DHT22 + MQ-135 |
-| **CI/CD** | GitHub Actions |
-
----
-
-## Cara Menjalankan (Flutter App)
-
-### Prerequisites
-
-- Flutter SDK >= 3.0.0
-- Dart SDK >= 3.11.0
-- Android Studio / VS Code
-- Akun Firebase
-
-### Instalasi
-
-1. **Clone repository**
-   ```bash
-   git clone https://github.com/masanuddin/SmartQuail.git
-   cd SmartQuail
-   ```
-
-2. **Install dependencies**
-   ```bash
-   flutter pub get
-   ```
-
-3. **Konfigurasi Firebase**
-   - Buat project baru di [Firebase Console](https://console.firebase.google.com)
-   - Aktifkan **Realtime Database**, **Authentication** (Phone), dan **Crashlytics**
-   - Download `google-services.json` (Android) dan letakkan di `android/app/`
-   - Download `GoogleService-Info.plist` (iOS) dan letakkan di `ios/Runner/`
-   - Update `lib/firebase_options.dart` dengan konfigurasi projectmu
-
-4. **Struktur Firebase RTDB**
-   ```json
-   {
-     "sensor_data": {
-       "temperature": 28.5,
-       "humidity": 70.2,
-       "thi": 74.1,
-       "ammonia": 12.3,
-       "relay_fan": false,
-       "relay_pump": false,
-       "online": true,
-       "hour": 14,
-       "minute": 30,
-       "device_id": "ESP32-01"
-     },
-     "controls": {
-       "fan": false,
-       "pump": false,
-       "feed_now": false
-     },
-      "history": {
-        "2026-05-20": {
-          "14:00": { "t": 28.0, "h": 65.0, "a": 15.0, "thi": 74.0, "f": 0, "p": 0, "ts": 1716199200 },
-          "14:05": { "t": 28.2, "h": 64.5, "a": 14.8, "thi": 74.2, "f": 0, "p": 0, "ts": 1716199500 }
-        }
-      }
-   }
-   ```
-
-5. **Jalankan aplikasi**
-   ```bash
-   flutter run
-   ```
-
----
-
-## Setup ESP32 (Arduino IDE)
-
-Proyek ini memiliki **2 versi firmware ESP32**:
-
-- **`esp32_pitik.ino` (v5)** — Versi awal, polling `/controls`, PWM fan, relay feeder
-- **ESP32 v9** — Versi terbaru: stream-based controls, watchdog, exponential backoff, NTP primary (RTC opsional), Nextion LCD, servo feeder
-
-### Hardware v5 (`esp32_pitik.ino`)
-
-| Komponen | Pin ESP32 | Fungsi |
-|----------|-----------|--------|
-| DHT22 | GPIO 4 | Sensor suhu & kelembaban |
-| MQ-135 | GPIO 34 (ADC) | Sensor gas amonia |
-| MOSFET IRF520 | GPIO 25 (PWM) | Kontrol kecepatan kipas |
-| Relay 1 | GPIO 26 | Kontrol pompa air |
-| Relay 2 | GPIO 27 | Kontrol auto-feeder |
-
-### Hardware v9 (rekomendasi terbaru)
-
-| Komponen | Pin ESP32 | Fungsi |
-|----------|-----------|--------|
-| DHT22 | GPIO 4 | Sensor suhu & kelembaban |
-| MQ-135 | GPIO 33 (ADC) | Sensor gas amonia |
-| Relay Fan | GPIO 26 | Kontrol kipas (active-LOW) |
-| Relay Pump | GPIO 27 | Kontrol pompa air (active-LOW) |
-| Servo Feeder | GPIO 18 | Auto-feeder servo |
-| Nextion LCD | GPIO 16 (RX), GPIO 17 (TX) | Display & kontrol lokal |
-| RTC DS1307 | I2C (SDA/SCL) | Opsional — NTP sebagai primary time source |
-
-**Perbedaan utama v9 vs v5:**
-- ⚡ Stream `/controls` real-time, bukan polling
-- 🛡️ Watchdog timer + exponential backoff Firebase
-- 📡 Smart send: hanya kirim sensor data kalau berubah (hemat bandwidth)
-- 🕐 NTP sebagai sumber waktu utama — RTC opsional (hindari kerusakan history seperti `2113-45-165`)
-- 🖥️ Dukungan Nextion LCD untuk kontrol lokal
-- 🍽️ Servo feeder + jadwal pakan 3x/hari otomatis
-
-### Library Arduino IDE
-
-Install via Library Manager:
-1. **Firebase ESP32 Client** by Mobizt
-2. **DHT sensor library** by Adafruit
-
-**v9:**
-1. **Firebase ESP32 Client** by Mobizt (stream)
-2. **DHT sensor library** by Adafruit
-3. **RTClib** by Adafruit (opsional)
-4. **ESP32Servo** by Kevin Harrington
-
-> Library `time.h` dan `esp_task_wdt.h` sudah built-in di ESP32 core.
-
-### Konfigurasi
-
-**v5 (`esp32_pitik.ino`):**
-```cpp
-#define WIFI_SSID       "***REMOVED***_kamu"
-#define WIFI_PASSWORD   "***REMOVED***_kamu"
-#define FIREBASE_HOST   "pitik-1ad2d-default-rtdb.asia-southeast1.firebasedatabase.app"
-#define FIREBASE_AUTH   "your_database_secret"
+```
+ DHT22 (temperature/RH) · MQ-137 (ammonia, ADC) · Nextion touch panel
+ Fan relay (GPIO47) · Pump relay (GPIO21) · Feeder servo (GPIO5)
+                         │
+                 ESP32-S3 — firmware v8.4.2
+                         │  HTTPS (Firebase_ESP_Client, Mobizt 4.4.17)
+         Firebase Realtime Database (asia-southeast1)
+                         │  realtime listener (firebase_database)
+                 PITIK Flutter app (this repository)
+                         │
+         Firebase Auth: phone number (OTP) or guest (anonymous)
 ```
 
-**v9:**
-```cpp
-#define WIFI_SSID        "***REMOVED***_kamu"
-#define WIFI_PASSWORD    "***REMOVED***_kamu"
-#define FIREBASE_HOST    "pitik-1ad2d-default-rtdb.asia-southeast1.firebasedatabase.app"
-#define FIREBASE_API_KEY "***REMOVED***"
+Key rules:
+
+- **The firmware defines the data contract.** The app adapts to the firmware, not the other way round.
+- The **Nextion** panel can control the fan, pump and feeder **without internet**; the ESP32 syncs those changes to `/controls`, and the app always follows `/controls` in real time.
+- The app **writes only to `/controls`**. `/sensor_data`, `/history` and `/control_log` are written only by the ESP32. This rule is enforced by `test/architecture_test.dart`.
+- Dates and times use **WIB (UTC+7)**; `timestamp`, `ts` and `epoch` are UTC epoch seconds.
+
+### App features
+
+- **Dashboard:** live temperature, humidity, THI and MQ-137 reading (raw ADC, labelled "not calibrated"), device online/offline status, THI level (Normal / Warning / Danger) using thresholds from `/controls`, fan, pump and feeder status, and a reconnect button.
+- **History:** 1 h / 24 h / 7 d / 30 d charts for temperature, humidity, THI and MQ-137, tap-to-read values, summary statistics and CSV copy.
+- **Control:** automatic-mode switch, fan and pump requests shown separately from the reported device state, atomic presets, and feed-now.
+- **Settings:** masked phone number, device information, THI thresholds, three feeding times, and account management.
+- **Guest mode:** read-only.
+
+The app UI is in Indonesian, for the intended users.
+
+### Running the app
+
+Requirements: Flutter 3.44.x (Dart ≥ 3.11), Android SDK and JDK 17+, and a Firebase project with Realtime Database, Phone Authentication and Crashlytics.
+
+```bash
+flutter pub get
+flutter analyze
+flutter test
+flutter run
 ```
-> v9 menggunakan API key + test mode auth, bukan legacy database secret.
 
-### Alur Kerja ESP32
+To use your own Firebase project, run `flutterfire configure` to regenerate `lib/firebase_options.dart`, and place your `google-services.json` in `android/app/`.
 
-**v5 (polling):**
-1. **Setup**: Konek WiFi -> Sync NTP -> Init Firebase -> Init sensor & aktuator
-2. **Loop**: Poll `/controls` tiap iterasi -> Sensor tiap 5s -> History tiap 5 menit
+A local preview with simulated data (no Firebase) is available:
 
-**v9 (stream + smart send):**
-1. **Setup**: Konek WiFi -> Sync NTP -> Init Firebase -> Start stream `/controls` -> Watchdog
-2. **Loop**: Stream callback real-time `/controls` -> Sensor tiap 2s -> Smart send (kirim hanya kalau data berubah > threshold) -> History tiap 5 menit (validasi tanggal sebelum tulis) -> Reconnect exponential backoff
+```bash
+flutter run -d web-server -t lib/main_preview.dart --web-hostname 127.0.0.1 --web-port 8080
+```
 
-### Firebase Paths (ESP32)
+### Firmware
 
-| Path | Arah | Format Data |
-|------|------|-------------|
-| `/sensor_data` | ESP32 tulis | `{temperature, humidity, thi, ammonia, relay_fan, relay_pump, online, hour, minute, device_id}` |
-| `/controls/fan` | ESP32 baca | `boolean` |
-| `/controls/pump` | ESP32 baca | `boolean` |
-| `/controls/feed_now` | ESP32 baca | `boolean` (one-shot, ESP32 reset ke false setelah eksekusi) |
-| `/history/{date}/{time}` | ESP32 tulis | `{t, h, a, thi, f, p, ts}` — `ts` = epoch detik (fallback Flutter) |
+| Path | Build |
+|---|---|
+| `firmware/pitik_v8_4_d2d4/` | **v8.4.2**, current production build (ESP32-S3) |
+| `firmware/pitik_v8_4/` | v8.4.1 (D2 fix only) |
+| `firmware/paper_v1.6-nx/` | v1.6-nx, the build evaluated in the paper (classic ESP32) |
+| `firmware/patches/`, `firmware/tools/` | Separate patches and local Firebase-emulator validation tools |
 
-**Catatan validasi history Flutter (`history_service.dart`):**
-- `temperature`: 5.0 — 60.0 °C
-- `humidity`: 5.0 — 100.0 %
-- `thi`: -20.0 — 110.0 *(threshold rendah menerima THI dari kandang bersuhu dingin)*
-- `timeKey`: format `HH:MM`. Jika rusak (RTC error), Flutter fallback ke field `ts` epoch.
+See [`firmware/README.md`](firmware/README.md) for build instructions.
 
 ---
 
-## Changelog
+## Documentation
 
-### v1.1.0 (26 Jun 2026) — Fix History & ESP32 v9 Sync
-
-| Komponen | Perubahan |
-|----------|-----------|
-| **Flutter** | Validasi THI: `> 40.0` → `> -20.0` — data THI rendah (22-30) tidak lagi difilter |
-| **Flutter** | Fallback timeKey: jika `HH:MM` rusak (RTC error), parse dari field `ts` (epoch) |
-| **ESP32 v9** | Ganti sumber waktu dari RTC DS1307 ke NTP (RTC opsional) |
-| **ESP32 v9** | Tambah validasi tanggal di `saveHistory()` — cegah garbage date masuk Firebase |
-| **ESP32 v9** | Tambah field `ts` (epoch timestamp) di node history sebagai fallback Flutter |
-| **ESP32 v9** | Stream-based `/controls` (real-time), exponential backoff Firebase, watchdog timer |
-
-> **Catatan:** ESP32 v9 menggunakan pin berbeda dari v5 di `esp32_pitik.ino` — cek bagian Setup ESP32 v9 di bawah.
+| Document | Contents |
+|---|---|
+| [`docs/DOCUMENTATION.md`](docs/DOCUMENTATION.md) | Full documentation of the app and firmware v8.4.2: data contract, architecture, changelog, testing, APK build, security notes |
+| [`docs/CHANGES_APP_FIRMWARE_v8.4.md`](docs/CHANGES_APP_FIRMWARE_v8.4.md) | Details of the app migration to the firmware v8.4 data contract |
+| [`docs/archive/`](docs/archive/) | Earlier notes from the ICIC-EL paper period (paper v1.1–v1.2); kept for reference and partly outdated |
+| `PITIK_redesign/` | Design exports and visual review captures of the UI redesign |
 
 ---
 
-## THI Index -- Panduan Zona
+## Security notes
 
-| Nilai THI | Status | Kondisi |
-|-----------|--------|---------|
-| < Normal Max | **Normal** | Kondisi optimal untuk puyuh |
-| Normal Max - Warning Max | **Warning** | Perlu perhatian, aktifkan kipas |
-| > Warning Max | **Danger** | Bahaya *heat stress*, tindakan segera |
-
-> **Rumus THI:** `THI = T - 0.55 * (1 - RH/100) * (T - 14.5)`
-> dimana T = suhu (°C) dan RH = kelembaban relatif (%)
-
-> **Catatan:** Threshold Normal dan Warning dapat dikonfigurasi melalui halaman Pengaturan di aplikasi (default: Normal < 72, Warning < 78).
+- Never commit `secrets.h`; copy `secrets.example.h` instead.
+- The Firebase client configuration in `lib/firebase_options.dart` and `android/app/google-services.json` is public by design. Database access must be restricted with Firebase Security Rules (see `docs/DOCUMENTATION.md`, section 10).
 
 ---
 
-## Tim Pengembang
+## Team
 
-| Nama | Role |
-|------|------|
-| Ricky Rudiansyah | Mobile Developer (Flutter) |
-| Marcellino Asanuddin | IoT & Hardware Engineer |
+| Name | Role |
+|---|---|
+| Ricky Rudiansyah | Mobile developer (Flutter, Firebase) |
+| Marcellino Asanuddin | IoT and hardware engineer (ESP32, sensors) |
+| Jurike V. Moniaga | Supervisor |
 | Prof. Dr. Ir. Widodo Budiharto | Supervisor |
 
----
-
-## Lisensi
-
-Project ini menggunakan lisensi [MIT](LICENSE).
+BINUS University, Jakarta, Indonesia.
 
 ---
 
-<div align="center">
-  <sub>Dibuat dengan ❤️ untuk para peternak puyuh Indonesia</sub>
-</div>
+## License
+
+This project is released under the [MIT License](LICENSE).

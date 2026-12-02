@@ -1,11 +1,11 @@
 // ============================================================
-//  Contoh secrets.h — SALIN menjadi "secrets.h" di folder yang sama,
-//  lalu isi dengan nilai dari sketch lama Anda.
-//  secrets.h di-ignore git (.gitignore: firmware/**/secrets.h).
-//  JANGAN commit nilai asli.
+//  Example secrets.h — COPY this file to "secrets.h" in the same folder,
+//  then fill in your own values.
+//  secrets.h is ignored by git (.gitignore: firmware/**/secrets.h).
+//  DO NOT commit real values.
 // ============================================================
 #pragma once
 
-#define WIFI_SSID        "***REMOVED***"
-#define WIFI_PASSWORD    "***REMOVED***"
-#define FIREBASE_API_KEY "***REMOVED***"
+#define WIFI_SSID        "your-2.4GHz-wifi-ssid"
+#define WIFI_PASSWORD    "your-wifi-password"
+#define FIREBASE_API_KEY "your-firebase-web-api-key"

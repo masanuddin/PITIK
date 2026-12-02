@@ -50,8 +50,19 @@ lib/firebase_options.dart
 # Backup files
 backup_codes/
 
-# Kredensial firmware ESP32 (Wi-Fi & API key) — jangan di-commit
+# ESP32 firmware credentials (Wi-Fi & API key) — never commit
 firmware/**/secrets.h
 
-# Artefak build Gradle Android
+# Android Gradle build artifacts
 android/build/
+
+# AI assistant context files (kept local only)
+CLAUDE.md
+README_AI_CONTEXT.md
+summary_pitik_konteks.md
+AGENTS.md
+.claude/
+
+# Python analysis outputs
+__pycache__/
+analysis/output/
